@@ -1,0 +1,5 @@
+[TR]
+Mors Code (Mors Coder) uygulaması Google Play Store servisleri (Google reklamlar vs...) haricinde kullanıcıdan kullanıcıdan veri toplamaz. Google servisleri verileri toplanması içinde Internet bağlantısı kullanır.
+
+[EN]
+The Morse Code app does not collect user data other than through Google Play Store services (Google ads, etc.). Google services use an internet connection to collect data.
